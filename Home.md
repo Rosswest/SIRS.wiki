@@ -1,7 +1,7 @@
 The SIRS Model is a (typically) 2D Lattice model used to simulate the effects of disease transmission. Alternatively known as the SIR model.
 
 * S - Susceptible
-*  I - Infected
+* I  - Infected
 * R - Recovered
 * S - Susceptible (again)
 
